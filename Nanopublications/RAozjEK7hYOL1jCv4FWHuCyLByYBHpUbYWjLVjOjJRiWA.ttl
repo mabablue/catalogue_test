@@ -2,10 +2,11 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
-@prefix sub: <https://w3id.org/np/RAAaezm_ikn5ufckdZktsx_qPyA4-tW0vbsXnuz9vQyMg/> .
+@prefix sub: <https://w3id.org/np/RAozjEK7hYOL1jCv4FWHuCyLByYBHpUbYWjLVjOjJRiWA/> .
 
 <https://w3id.org/iadopt/variable/RAAaezm_ikn5ufckdZktsx_qPyA4-tW0vbsXnuz9vQyMg> a owl:NamedIndividual,
         iop:Variable ;
+    skos:altLabel "Dynamic viscosity of polystyrene" ;
     skos:definition "Dynamic shear viscosity of polystyrene PS042 under the testing conditions of DIN 51810-1" ;
     skos:prefLabel "Dynamic shear viscosity of PS042" ;
     iop:hasConstraint sub:d0 ;

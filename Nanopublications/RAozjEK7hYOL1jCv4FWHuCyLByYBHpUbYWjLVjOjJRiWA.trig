@@ -1,5 +1,5 @@
-@prefix this: <https://w3id.org/np/RAAaezm_ikn5ufckdZktsx_qPyA4-tW0vbsXnuz9vQyMg> .
-@prefix sub: <https://w3id.org/np/RAAaezm_ikn5ufckdZktsx_qPyA4-tW0vbsXnuz9vQyMg/> .
+@prefix this: <https://w3id.org/np/RAozjEK7hYOL1jCv4FWHuCyLByYBHpUbYWjLVjOjJRiWA> .
+@prefix sub: <https://w3id.org/np/RAozjEK7hYOL1jCv4FWHuCyLByYBHpUbYWjLVjOjJRiWA/> .
 @prefix np: <http://www.nanopub.org/nschema#> .
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix nt: <https://w3id.org/np/o/ntemplate/> .
@@ -25,6 +25,7 @@ sub:assertion {
   
   <https://w3id.org/iadopt/variable/RAAaezm_ikn5ufckdZktsx_qPyA4-tW0vbsXnuz9vQyMg> a
       <http://www.w3.org/2002/07/owl#NamedIndividual>, <https://w3id.org/iadopt/ont/Variable>;
+    skos:altLabel "Dynamic viscosity of polystyrene";
     skos:definition "Dynamic shear viscosity of polystyrene PS042 under the testing conditions of DIN 51810-1";
     skos:prefLabel "Dynamic shear viscosity of PS042";
     <https://w3id.org/iadopt/ont/hasConstraint> sub:d0;
@@ -46,19 +47,21 @@ sub:provenance {
 sub:pubinfo {
   orcid:0000-0003-2195-3997 foaf:name "Barbara Magagna" .
   
-  this: dct:created "2026-11-18T11:46:31.049Z"^^xsd:dateTime;
+  this: dct:created "2026-11-29T10:03:53.347Z"^^xsd:dateTime;
     dct:creator orcid:0000-0003-2195-3997;
     dct:license <https://creativecommons.org/licenses/by/4.0/>;
     npx:introduces <https://w3id.org/iadopt/variable/RAAaezm_ikn5ufckdZktsx_qPyA4-tW0vbsXnuz9vQyMg>;
+    npx:supersedes <https://w3id.org/np/RAAaezm_ikn5ufckdZktsx_qPyA4-tW0vbsXnuz9vQyMg>;
     npx:wasCreatedAt <https://nanodash.knowledgepixels.com/>;
     nt:wasCreatedFromProvenanceTemplate ns1:RANwQa4ICWS5SOjw7gp99nBpXBasapwtZF1fIM3H2gYTM;
     nt:wasCreatedFromPubinfoTemplate ns1:RAA2MfqdBCzmz9yVWjKLXNbyfBNcwsMmOqcNUxkk1maIM,
-      <https://w3id.org/np/RACJ58Gvyn91LqCKIO9zu1eijDQIeEff28iyDrJgjSJF8>, <https://w3id.org/np/RAukAcWHRDlkqxk7H2XNSegc1WnHI569INvNr-xdptDGI>;
+      <https://w3id.org/np/RACJ58Gvyn91LqCKIO9zu1eijDQIeEff28iyDrJgjSJF8>, <https://w3id.org/np/RAKc76yHLDbloE6ObluzYQsfX37v6qrZXbYeIKpe8-YUo>,
+      <https://w3id.org/np/RAoTD7udB2KtUuOuAe74tJi1t3VzK0DyWS7rYVAq1GRvw>, <https://w3id.org/np/RAukAcWHRDlkqxk7H2XNSegc1WnHI569INvNr-xdptDGI>;
     nt:wasCreatedFromTemplate <https://w3id.org/np/RAlibtZpJm8HM-OVzw9LZeCJg6FyK8CEtXnqqWq5JBy-Y/template> .
   
   sub:sig npx:hasAlgorithm "RSA";
     npx:hasPublicKey "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCM0tu3I/KK6A/qPha/6pfngQZ4LBQpLnKAcIUuZLnSEb0epJ2IoY3zh/4N42us/6LpCHgZZZtSOTm5/KVo+OTDIqo294PpEZAO70u5DcMcGMC5OufzxGKs3Dwdo6XqPiDHxXuiaKCTO7/ABWAi7CtFoMrqJAHfeyqe82dAiH2IiwIDAQAB";
-    npx:hasSignature "GKx2SPGhb6B+p6TzfymMFE7a95LvKC46ei/ywx0MxvS/u+9IyPiFyIdZhviezNPG7+BADF1lDppT6XY/64349m0XkBSNOoiPF8gSeQNdvFJl3C/Lu32SH+wneP1Ph5U95k0Klc/lJ3AG4PkTPa7M+L7KOvJlNv+pCvFEpmlrWsQ=";
+    npx:hasSignature "LQ9cxG00avvV2vpacjvI+GJpkSuotsq/sFXuX+KgHdNekvOtGpshDc4z6K3+5p7r1G3rEfqxswZKoctVsV/9fUEeS+NNDbnMc3zcdBQcrb2K9yG9iymn9s//r9biTBKKOT+ui/eEdWHz8VwWks+TKAoCRAdRQYYB6debMTCUDYA=";
     npx:hasSignatureTarget this:;
     npx:signedBy orcid:0000-0003-2195-3997 .
 }
